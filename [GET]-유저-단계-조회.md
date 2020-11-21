@@ -28,7 +28,7 @@
         "needLikeCount": 19
     }
 }
-
+```
 * userLevel: "유저 단계"
 * needLikeCount: "다음 단계를 가기 위한 필요한 칭찬 수"
 
