@@ -4,3 +4,4 @@
 <br>
 
 - [[GET] 홈 화면](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%ED%99%88-%ED%99%94%EB%A9%B4)
+- [[GET] 칭찬 유저 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B5%9C%EA%B7%BC-%EC%B9%AD%EC%B0%AC-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C)
