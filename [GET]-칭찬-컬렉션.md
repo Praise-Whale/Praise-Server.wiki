@@ -40,10 +40,10 @@
     }
 }
 ```
-* createdAt: "칭찬 문구가 온 날짜"
-* daily_praise: "칭찬 문장"
-* name: "칭찬을 한 대상"
-* praiseCount: "유저가 칭찬을 한 총 수"
+* createdAt: 칭찬 문구가 온 날짜
+* daily_praise: 칭찬 문장
+* name: 칭찬을 한 대상
+* likeCount: 유저가 칭찬을 한 총 수
 
 
 #### ㅤ
