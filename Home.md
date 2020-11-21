@@ -1,1 +1,2 @@
-Welcome to the Praise_Server wiki!
+> ## BASE URL
+> ### 52.79.90.119:3000/
