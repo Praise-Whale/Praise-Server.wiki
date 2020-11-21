@@ -18,11 +18,11 @@
 ```json
 {
 	"id" : "test",
-	"userName" : "홍길동"
+	"name" : "홍길동"
 }
 ```
 * id : 칭찬인덱스
-* userName : 칭찬한 사람 이름 
+* name : 칭찬한 사람 이름 
 
 
 #### ㅤ
