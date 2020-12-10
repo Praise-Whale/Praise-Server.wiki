@@ -23,7 +23,8 @@
 
 ```json
 {
-    "nickName" : "Gyunny",	
+    "nickName" : "Gyunny",
+    "whaleName: "GyunnyWhale"	
 }
 ```
 
