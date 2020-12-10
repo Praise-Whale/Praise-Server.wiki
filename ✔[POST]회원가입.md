@@ -43,9 +43,6 @@
 }
 ```
 
-* accessToken : 엑세스 토큰
-* userIdx : 유저인덱스
-
 #### ㅤ
 ### < Fail >
 
