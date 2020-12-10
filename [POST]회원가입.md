@@ -24,7 +24,7 @@
 ```json
 {
     "nickName" : "Gyunny",
-    "whaleName: "GyunnyWhale"	
+    "whaleName": "GyunnyWhale"	
 }
 ```
 
