@@ -46,23 +46,20 @@
 #### ㅤ
 ### < Fail >
 
-- 아이디 중복
-
-```json
-{
-    "status": 400,
-    "success": false,
-    "message": "이미 사용중인 아이디입니다."
-}
-```
-
 
 - 데이터 누락 
 ```json
 {
     "status": 400,
-    "success": false,
     "message": "필요한 값이 없습니다. "
+}
+```
+
+- 서버 에러
+```json
+{
+    "status": 500,
+    "message": "서버 내부 에러입니다"
 }
 ```
 ### ㅤ
