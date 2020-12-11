@@ -30,9 +30,9 @@
     "data": {
         "nickName": "Gyunny",
         "whaleName": "고래1",
-        "userLevel": 1,
-        "praiseCount": 3,
-        "praiseNeedCount": 7
+        "userLevel": 0,
+        "praiseCount": 4,
+        "levelUpNeedCount": 10
     }
 }
 ```
