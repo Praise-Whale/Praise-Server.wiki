@@ -46,6 +46,12 @@
                 "praise": {
                     "today_praise": "넌 참 사랑스러워"
                 }
+            },
+            {
+                "praisedName": "영민",
+                "praise": {
+                    "today_praise": "너가 내 친구라서 참 좋아"
+                }
             }
         ],
         "nickName": "Gyunny",
