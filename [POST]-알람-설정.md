@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /users/alarm | 알람 설정  |
+| POST    | /users/alarm | 알람 설정  |
 
 <br>
 
@@ -15,6 +15,16 @@
 {
     "Content-Type": "application/json",
     "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QzIiwibmFtZSI6Iu2FjOyKpO2KuCIsImlhdCI6MTU3NzczNTQwNSwiZXhwIjoxNTgwMzI3NDA1LCJpc3MiOiJPdW5jZV9TZXJ2ZXIifQ.V4hcw4bxwICn4p7nz15ToUw63ok-QmbIbWx7gvDMouI"
+}
+```
+
+
+### ㅤ
+## Request Body
+
+```json
+{
+    "alarmSet" : true
 }
 ```
 
