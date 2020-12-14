@@ -32,7 +32,7 @@
         "whaleName": "고래1",
         "userLevel": 0,
         "praiseCount": 4,
-        "levelUpNeedCount": 10
+        "levelUpNeedCount": 5
     }
 }
 ```
