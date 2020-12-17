@@ -31,7 +31,7 @@
     "data": {
        "praiseId" : 1,
        "today_praise" : "칭찬 내용",
-       "praise_description" : "칭찬 미션",
+       "praise_description" : "칭찬 미션 설명",
        "nickName" : "닉네임"
     },
 }
