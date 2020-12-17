@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /users/home | 유저 첫 번째 탭  |
+| GET    | /home | 유저 첫 번째 탭  |
 
 <br>
 
@@ -29,7 +29,7 @@
     "status": 200,
     "message": "유저 홈 조회 성공입니다",
     "data": {
-       "praseId" : 1,
+       "praiseId" : 1,
        "today_praise" : "칭찬 내용",
        "praise_description" : "칭찬 미션",
        "nickName" : "닉네임"
