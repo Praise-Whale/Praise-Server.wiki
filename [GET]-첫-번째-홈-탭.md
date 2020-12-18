@@ -33,8 +33,7 @@
            "today_praise" : "오늘의 칭찬 내용",
            "praise_description" : "칭찬 미션 설명"
        },
-       "nickName" : "닉네임",
-       "praiseCount" : 4
+       "nickName" : "닉네임"
     }
 }
 ```
