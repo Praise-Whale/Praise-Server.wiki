@@ -15,7 +15,7 @@
 ```json
 {
     "Content-Type": "application/json",
-    "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QzIiwibmFtZSI6Iu2FjOyKpO2KuCIsImlhdCI6MTU3NzczNTQwNSwiZXhwIjoxNTgwMzI3NDA1LCJpc3MiOiJPdW5jZV9TZXJ2ZXIifQ.V4hcw4bxwICn4p7nz15ToUw63ok-QmbIbWx7gvDMouI"
+    "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoyMCwiaWF0IjoxNjA4MTk4MTEzLCJleHAiOjE2MTA3OTAxMTMsImlzcyI6InByYWlzZSJ9.fzeBLLwK_TyzUskovaBujiFF_I4cEm5OlmzWFv_da_4"
 }
 ```
 
@@ -29,11 +29,13 @@
     "status": 200,
     "message": "유저 홈 조회 성공입니다",
     "data": {
-       "praiseId" : 1,
-       "today_praise" : "칭찬 내용",
-       "praise_description" : "칭찬 미션 설명",
-       "nickName" : "닉네임"
-    },
+       "homePraise" : {
+           "today_praise" : "오늘의 칭찬 내용",
+           "praise_description" : "칭찬 미션 설명"
+       },
+       "nickName" : "닉네임",
+       "praiseCount" : 4
+    }
 }
 ```
 
