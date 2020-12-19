@@ -35,8 +35,8 @@
     "status": 200,
     "message": "회원가입 성공입니다",
     "data": {
-        levelCheck: true,
-        userLevel: 2
+        "levelCheck": true,
+        "userLevel": 2
     }
 }
 ```
