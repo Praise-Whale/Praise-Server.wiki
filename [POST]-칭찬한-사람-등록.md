@@ -35,7 +35,7 @@
 ```json
 {
     "status": 200,
-    "message": "회원가입 성공입니다",
+    "message": "칭찬한 사람 등록 성공입니다",
     "data": {
         "levelCheck": true,
         "userLevel": 2
