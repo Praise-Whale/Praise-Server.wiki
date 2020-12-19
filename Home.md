@@ -19,7 +19,7 @@
 
 - [[GET] 최근칭찬 유저 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B5%9C%EA%B7%BC-%EC%B9%AD%EC%B0%AC-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C)
 - [[GET] 칭찬 컬렉션 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EC%BB%AC%EB%A0%89%EC%85%98-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-- [[POST] 칭찬한 사람 등록]()
+- [[POST] 칭찬한 사람 등록](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPOST%5D-%EC%B9%AD%EC%B0%AC%ED%95%9C-%EC%82%AC%EB%9E%8C-%EB%93%B1%EB%A1%9D)
 
 ### ✔기타
 
