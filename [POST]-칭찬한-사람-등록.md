@@ -38,7 +38,7 @@
     "message": "칭찬한 사람 등록 성공입니다",
     "data": {
         "levelCheck": true,
-        "userLevel": 2
+        "toastCount": 2
     }
 }
 ```
