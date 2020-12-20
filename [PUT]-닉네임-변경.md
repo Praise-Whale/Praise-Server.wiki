@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| PUT    | /users/nickName | 닉네임 변경  |
+| PUT    | /users/nickname | 닉네임 변경  |
 
 ![사진삽입](https://user-images.githubusercontent.com/68318945/102718386-34988e80-432b-11eb-849e-fac20c2c2cd4.png)
 
