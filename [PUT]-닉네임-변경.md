@@ -3,6 +3,7 @@
 | ------ | ------------------------------------------- | --------- |
 | PUT    | /users/nickName | 닉네임 변경  |
 
+![사진삽입](https://user-images.githubusercontent.com/68318945/102716230-dadd9780-431d-11eb-8e68-ff5f485311e0.png)
 
 ### ㅤ
 ## Request Header
