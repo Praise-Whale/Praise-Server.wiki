@@ -1,0 +1,66 @@
+
+| 메소드 | 경로                                        | 설명      |
+| ------ | ------------------------------------------- | --------- |
+| UPDATE    | /users/nickName | 닉네임 변경  |
+
+
+### ㅤ
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json"
+}
+```
+
+### ㅤ
+## Request Body
+
+```json
+{
+    "nickName" : "DAIN",	
+}
+```
+
+
+#### ㅤ
+## Response
+
+### < Success >
+```json
+{
+    "status": 200,
+    "message": "닉네임 변경 성공입니다",
+}
+```
+
+#### ㅤ
+### < Fail >
+
+
+- 데이터 누락 
+```json
+{
+    "status": 400,
+    "message": "필요한 값이 없습니다."
+}
+```
+
+- 닉네임 중복 
+```json
+{
+    "status": 400,
+    "message": "닉네임이 존재합니다."
+}
+```
+
+- 서버 에러
+```json
+{
+    "status": 500,
+    "message": "서버 내부 에러입니다"
+}
+```
+### ㅤ
+### ㅤ
+
