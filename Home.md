@@ -9,7 +9,7 @@
 - [[POST] 로그인](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) - 정균
 - [[GET] 닉네임 중복체크](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC) - 정균
 - [[PUT] 닉네임 변경](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPUT%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD) - 다인
-- [[POST] 토큰 재발급]()
+- [[POST] 토큰 재발급](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPUT%5D-%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89) - 정균
 
 ### ✔ 홈 탭
 
