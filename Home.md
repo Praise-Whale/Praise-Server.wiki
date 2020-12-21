@@ -3,8 +3,8 @@
 
 <br>
 
-- accessToken : 30일 
-- refreshToken : 30일
+- accessToken : 기간 30일 
+- refreshToken : 기간 30일
 
 
 ### ✔유저
