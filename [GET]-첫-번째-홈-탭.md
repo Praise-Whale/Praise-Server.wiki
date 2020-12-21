@@ -29,11 +29,8 @@
     "status": 200,
     "message": "유저 홈 조회 성공입니다",
     "data": {
-       "homePraise" : {
-           "today_praise" : "오늘의 칭찬 내용",
-           "praise_description" : "칭찬 미션 설명"
-       },
-       "nickName" : "닉네임"
+        "today_praise": "너가 내 친구라서 참 좋아",
+        "praise_description": "항상 내 편인 친구에게 고마움을 표현해보세요 :)"
     }
 }
 ```
