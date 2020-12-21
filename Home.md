@@ -1,6 +1,9 @@
 > ## BASE URL
 > ### 52.79.90.119:3000/
 
+- accessToken : 30일 
+- refreshToken : 30일
+
 <br>
 
 ### ✔유저
