@@ -29,8 +29,9 @@
     "status": 200,
     "message": "유저 홈 조회 성공입니다",
     "data": {
-        "today_praise": "너가 내 친구라서 참 좋아",
-        "praise_description": "항상 내 편인 친구에게 고마움을 표현해보세요 :)"
+        "praiseId": 1,
+        "today_praise": "엄마 아빠 사랑해요",
+        "praise_description": "항상 나를 보살펴준 부모님께 사랑을 전해보아요 :)"
     }
 }
 ```
