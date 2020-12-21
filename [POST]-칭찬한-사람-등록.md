@@ -35,10 +35,10 @@
 ```json
 {
     "status": 200,
-    "message": "칭찬한 사람 등록 성공입니다",
+    "message": "칭찬한 사람이 등록되었습니다",
     "data": {
-        "levelCheck": true,
-        "toastCount": 2
+        "levelUpCheck": false,
+        "userLevel": 1
     }
 }
 ```
