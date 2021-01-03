@@ -23,7 +23,8 @@
 
 ```json
 {
-    "Content-Type": "application/json"
+    "nickName": "Gyunny"
+    "waleName": "남쿵고래"
 }
 ```
 
