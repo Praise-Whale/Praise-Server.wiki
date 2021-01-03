@@ -21,12 +21,10 @@
 ### ㅤ
 ## Request Body
 
-```json
-{
-    "nickName" : "Gyunny",
-    "whaleName": "GyunnyWhale"	
-}
-```
+| 이름 | 타입            | 설명 |
+| ------ | -------------------- |  ----|
+email | String  | user의 이메일 값 | 
+password | String | user의 비밀번호 값 | 
 
 
 #### ㅤ
