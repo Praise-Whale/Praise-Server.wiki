@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /praise/yearMonth | 년, 월별 칭찬 카드 조회  |
+| GET    | /praise/:year/:month | 연도, 월별 칭찬 카드 조회  |
 
 
 <br>
@@ -17,6 +17,15 @@
     "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjozOCwiaWF0IjoxNjEyMjc3MzQxLCJleHAiOjE2MTQ4NjkzNDEsImlzcyI6InByYWlzZSJ9.tYMMe-wQUgH1bC4K9VSb2l7zhBBk9B1ja3CdYvFSwxg"
 }
 ```
+
+### ㅤ
+
+## Request Params
+
+| 이름 | 타입            | 설명 |
+| ------ | -------------------- |  ----|
+year | Integer  | 조회할 연도 |
+month | Integer  | 조회할 월 |
 
 
 #### ㅤ
