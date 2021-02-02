@@ -1,12 +1,12 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /praise/:praiseId | 칭찬한 사람 등록  |
+| POST    | /home/card | 칭찬 카드 조회  |
 
 
 <br>
 
-![스크린샷 2020-12-19 오후 4 35 42](https://user-images.githubusercontent.com/45676906/102683999-450c1480-4218-11eb-86fd-481e07c64556.png)
+![카드조회](https://user-images.githubusercontent.com/68318945/106564915-4481d000-6571-11eb-9f7b-ba5ed3961c8a.png)
 
 ### ㅤ
 ## Request Header
