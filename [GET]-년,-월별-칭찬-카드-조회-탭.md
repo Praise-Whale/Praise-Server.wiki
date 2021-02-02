@@ -26,7 +26,7 @@
 ```json
 {
     "status": 200,
-    "message": "칭찬 컬렉션 전체 조회 성공입니다",
+    "message": "칭찬 컬렉션 년,월별 조회 성공입니다",
     "data": {
         "collectionPraise": [
             {
