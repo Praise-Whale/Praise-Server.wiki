@@ -23,7 +23,8 @@
 
 ```json
 {
-    "praisedName" : "Name",
+    "praiseYear" : 2021,
+    "praiseMonth" : 1
 }
 ```
 
@@ -35,7 +36,7 @@
 ```json
 {
     "status": 200,
-    "message": "칭찬한 사람이 등록되었습니다",
+    "message": "칭찬 카드 조회 성공입니다",
     "data": {
         "levelUpCheck": false,
         "userLevel": 1
