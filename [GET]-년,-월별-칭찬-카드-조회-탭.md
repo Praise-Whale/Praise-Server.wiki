@@ -18,16 +18,6 @@
 }
 ```
 
-### ㅤ
-## Request Body
-
-```json
-{
-    "praiseYear" : 2021,
-    "praiseMonth" : 1
-}
-```
-
 
 #### ㅤ
 ## Response
@@ -36,10 +26,36 @@
 ```json
 {
     "status": 200,
-    "message": "칭찬 컬렉션 년,월별 조회 성공입니다",
+    "message": "칭찬 컬렉션 전체 조회 성공입니다",
     "data": {
-        "levelUpCheck": false,
-        "userLevel": 1
+        "collectionPraise": [
+            {
+                "praisedName": "희빈",
+                "praise": {
+                    "today_praise": "너가 내 친구라서 참 좋아"
+                }
+            },
+            {
+                "praisedName": "윤소",
+                "praise": {
+                    "today_praise": "엄마 아빠 사랑해요"
+                }
+            },
+            {
+                "praisedName": "나영",
+                "praise": {
+                    "today_praise": "넌 참 사랑스러워"
+                }
+            },
+            {
+                "praisedName": "영민",
+                "praise": {
+                    "today_praise": "너가 내 친구라서 참 좋아"
+                }
+            }
+        ],
+        "nickName": "Gyunny",
+        "praiseCount": 4
     }
 }
 ```
@@ -47,14 +63,6 @@
 #### ㅤ
 ### < Fail >
 
-
-- 데이터 누락 
-```json
-{
-    "status": 400,
-    "message": "필요한 값이 없습니다."
-}
-```
 
 - 유효하지 않은 토큰
 ```json
