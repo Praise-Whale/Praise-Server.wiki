@@ -1,12 +1,12 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /home/card | 칭찬 카드 조회  |
+| POST    | /home/card | 년, 월별 칭찬 카드 조회  |
 
 
 <br>
 
-![카드조회](https://user-images.githubusercontent.com/68318945/106564915-4481d000-6571-11eb-9f7b-ba5ed3961c8a.png)
+![년,월별 카드조회](https://user-images.githubusercontent.com/68318945/106566273-7300aa80-6573-11eb-8f21-3ded656f430d.png)
 
 ### ㅤ
 ## Request Header
