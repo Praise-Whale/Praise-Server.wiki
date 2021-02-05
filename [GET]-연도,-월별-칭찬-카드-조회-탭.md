@@ -37,34 +37,54 @@ month | Integer  | 조회할 월 |
     "status": 200,
     "message": "칭찬 컬렉션 년,월별 조회 성공입니다",
     "data": {
-        "collectionPraise": [
+        "praiseCount": [
             {
-                "praisedName": "희빈",
-                "praise": {
-                    "today_praise": "너가 내 친구라서 참 좋아"
-                }
-            },
-            {
-                "praisedName": "윤소",
-                "praise": {
-                    "today_praise": "엄마 아빠 사랑해요"
-                }
-            },
-            {
-                "praisedName": "나영",
-                "praise": {
-                    "today_praise": "넌 참 사랑스러워"
-                }
-            },
-            {
-                "praisedName": "영민",
-                "praise": {
-                    "today_praise": "너가 내 친구라서 참 좋아"
-                }
+                "praiseCount": 10
             }
         ],
-        "nickName": "Gyunny",
-        "praiseCount": 4
+        "collectionPraise": [
+            {
+                "praisedName": "규니1",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니2",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니3",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "희빈",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "정은",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "정은",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            }
+        ],
+        "nickName": "Gyunny"
     }
 }
 ```
