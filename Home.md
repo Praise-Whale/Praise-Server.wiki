@@ -18,7 +18,7 @@
 ### ✔ 홈 탭
 
 - [[GET] 첫 번째 탭](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B2%AB-%EB%B2%88%EC%A7%B8-%ED%99%88-%ED%83%AD) - 다인 
-- [[GET] 유저 세 번째 탭](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%9C%A0%EC%A0%80-%EC%84%B8%EB%B2%88-%EC%A7%B8-%ED%83%AD) - 정균
+- [[GET] 유저 세 번째 탭](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%9C%A0%EC%A0%80-%EC%84%B8-%EB%B2%88%EC%A7%B8-%ED%83%AD) - 정균
 
 
 ### ✔칭찬
