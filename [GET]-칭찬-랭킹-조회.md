@@ -18,15 +18,6 @@
 }
 ```
 
-### ㅤ
-
-## Request Params
-
-| 이름 | 타입            | 설명 |
-| ------ | -------------------- |  ----|
-year | Integer  | 조회할 연도 |
-month | Integer  | 조회할 월 |
-
 
 #### ㅤ
 ## Response
