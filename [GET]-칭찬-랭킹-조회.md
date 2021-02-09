@@ -1,12 +1,12 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /praise/:year/:month | 연도, 월별 칭찬 카드 조회  |
+| GET    | /praise/:year/:month | 칭찬 랭킹 조회하기  |
 
 
 <br>
 
-![년,월별 카드조회](https://user-images.githubusercontent.com/68318945/106566273-7300aa80-6573-11eb-8f21-3ded656f430d.png)
+![칭찬 랭킹](https://user-images.githubusercontent.com/68318945/107383231-23eae480-6b34-11eb-9684-0e8bb73aea59.png)
 
 ### ㅤ
 ## Request Header
