@@ -1,3 +1,6 @@
+## 📎 BASE URL : [http://52.79.90.119/](http://52.79.90.119/)
+<br>
+
 > ## Token
 
 - accessToken : 기간 30일 
