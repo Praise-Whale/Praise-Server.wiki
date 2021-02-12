@@ -37,11 +37,7 @@ month | Integer  | 조회할 월 |
     "status": 200,
     "message": "칭찬 컬렉션 년,월별 조회 성공입니다",
     "data": {
-        "praiseCount": [
-            {
-                "praiseCount": 10
-            }
-        ],
+        "praiseCount": 10,
         "collectionPraise": [
             {
                 "praisedName": "규니1",
@@ -83,8 +79,7 @@ month | Integer  | 조회할 월 |
                 "praisedName": "정은",
                 "today_praise": "너가 내 친구라서 참 좋아"
             }
-        ],
-        "nickName": "Gyunny"
+        ]
     }
 }
 ```
