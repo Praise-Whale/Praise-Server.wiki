@@ -7,7 +7,7 @@
 
 <br>
 
-![년,월별 카드조회](https://user-images.githubusercontent.com/68318945/106566273-7300aa80-6573-11eb-8f21-3ded656f430d.png)
+![칭찬 카드 조회](https://user-images.githubusercontent.com/68318945/107855260-91fd1780-6e64-11eb-8f4d-f28b8e4ae6ab.png)
 
 ### ㅤ
 ## Request Header
