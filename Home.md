@@ -22,7 +22,7 @@
 ### ✔칭찬
 
 - [[GET] 최근칭찬 유저 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B5%9C%EA%B7%BC-%EC%B9%AD%EC%B0%AC-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C) - 정균 
-- [[GET] 칭찬 컬렉션 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%97%B0%EB%8F%84,-%EC%9B%94%EB%B3%84-%EC%B9%AD%EC%B0%AC-%EC%B9%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C-%ED%83%AD) - 정균, 다인
+- [[GET] 칭찬 카드 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EC%B9%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C-%ED%83%AD) - 정균, 다인
 - [[GET] 칭찬 랭킹 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C) - 다인
 - [[POST] 칭찬한 사람 등록](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPOST%5D-%EC%B9%AD%EC%B0%AC%ED%95%9C-%EC%82%AC%EB%9E%8C-%EB%93%B1%EB%A1%9D) - 다인
 
