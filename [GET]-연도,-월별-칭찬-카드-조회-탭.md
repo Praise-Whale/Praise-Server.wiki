@@ -41,42 +41,52 @@ month | Integer  | 조회할 월 |
         "collectionPraise": [
             {
                 "praisedName": "규니1",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니2",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니3",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "규니",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "희빈",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "정은",
+                "created_at": "2020-12-21T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             },
             {
                 "praisedName": "정은",
+                "created_at": "2020-12-27T00:00:00.000Z",
                 "today_praise": "너가 내 친구라서 참 좋아"
             }
         ]
