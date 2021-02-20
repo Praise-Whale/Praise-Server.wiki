@@ -28,7 +28,7 @@
     "message": "최근 칭찬 유저 조회 성공입니다",
     "data": [
         {
-            "name": "희빈"
+            "praisedName": "희빈"
         },
         {
             "name": "윤소"
