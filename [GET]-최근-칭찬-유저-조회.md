@@ -31,10 +31,10 @@
             "praisedName": "희빈"
         },
         {
-            "name": "윤소"
+            "praisedName": "윤소"
         },
         {
-            "name": "나영"
+            "praisedName": "나영"
         }
     ]
 }
