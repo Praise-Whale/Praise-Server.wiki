@@ -37,8 +37,8 @@
     "status": 200,
     "message": "칭찬한 사람이 등록되었습니다",
     "data": {
-        "levelUpCheck": false,
-        "userLevel": 1
+        "toastCount": 4,
+        "levelCheck": false
     }
 }
 ```
