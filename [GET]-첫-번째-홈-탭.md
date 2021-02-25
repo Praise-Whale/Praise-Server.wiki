@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /home | 유저 첫 번째 탭  |
+| GET    | /home/:praiseId | 유저 첫 번째 탭  |
 
 <br>
 
@@ -29,9 +29,11 @@
     "status": 200,
     "message": "유저 홈 조회 성공입니다",
     "data": {
-        "praiseId": 1,
-        "today_praise": "엄마 아빠 사랑해요",
-        "praise_description": "항상 나를 보살펴준 부모님께 사랑을 전해보아요 :)"
+        "homePraise": {
+            "id": 2,
+            "today_praise": "개발천재~~",
+            "praise_description": "개발을 잘하는 친구들에게"
+        }
     }
 }
 ```
