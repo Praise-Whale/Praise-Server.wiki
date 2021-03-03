@@ -25,6 +25,7 @@
 - [[GET] 칭찬 카드 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EC%B9%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C-%ED%83%AD) - 정균, 다인
 - [[GET] 칭찬 랭킹 조회](https://github.com/Praise-Whale/Praise_Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C) - 다인
 - [[POST] 칭찬한 사람 등록](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPOST%5D-%EC%B9%AD%EC%B0%AC%ED%95%9C-%EC%82%AC%EB%9E%8C-%EB%93%B1%EB%A1%9D) - 다인
+- [[GET] 칭찬 대상별 칭찬 내역](https://github.com/Praise-Whale/Praise-Server/wiki/%5BGET%5D-%EC%B9%AD%EC%B0%AC-%EB%8C%80%EC%83%81%EB%B3%84-%EC%B9%AD%EC%B0%AC-%EB%82%B4%EC%97%AD) - 다인
 
 ### ✔기타
 
