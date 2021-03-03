@@ -30,7 +30,17 @@
     "message": "해당 대상 칭찬 카드 조회 성공입니다",
     "data": {
         "praiseCount": 38,
-        "collectionPraise": []
+        "collectionPraise": [
+            {
+                "praisedName": "규니1",
+                "created_at": "2020-12-21T00:00:00.000Z",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            },
+            {
+                "praisedName": "규니2",
+                "created_at": "2020-12-21T00:00:00.000Z",
+                "today_praise": "너가 내 친구라서 참 좋아"
+            }]
     }
 }
 ```
