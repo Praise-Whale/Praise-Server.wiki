@@ -42,6 +42,9 @@ month | Integer  | 조회할 월 |
     "message": "칭찬 컬렉션 전체 조회 성공입니다",
     "data": {
         "praiseCount": 32,
+        "firstDate": {
+            "created_at": "2021-02-06T07:12:03.000Z"
+        },
         "collectionPraise": [
             {
                 "praisedName": "규니1",
@@ -214,57 +217,20 @@ month | Integer  | 조회할 월 |
     "status": 200,
     "message": "칭찬 컬렉션 년,월별 조회 성공입니다",
     "data": {
-        "praiseCount": 10,
+        "praiseCount": 2,
+        "firstDate": {
+            "created_at": "2021-02-06T07:12:03.000Z"
+        },
         "collectionPraise": [
             {
-                "praisedName": "규니1",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
+                "praisedName": "정균",
+                "created_at": "2021-04-06T07:18:16.000Z",
+                "today_praise": "수고했어, 오늘도"
             },
             {
-                "praisedName": "규니2",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "규니3",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "규니",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "규니",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "규니",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "규니",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "희빈",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "정은",
-                "created_at": "2020-12-21T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
-            },
-            {
-                "praisedName": "정은",
-                "created_at": "2020-12-27T00:00:00.000Z",
-                "today_praise": "너가 내 친구라서 참 좋아"
+                "praisedName": "호준",
+                "created_at": "2021-04-06T07:18:13.000Z",
+                "today_praise": "수고했어, 오늘도"
             }
         ]
     }
