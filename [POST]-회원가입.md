@@ -24,7 +24,7 @@
 ```json
 {
     "nickName": "Gyunny",
-    "whaleName": "남궁고래"
+    "whaleName": "남궁고래",
     "deviceToken: "sdsdsdsdadqwda"
 }
 ```
