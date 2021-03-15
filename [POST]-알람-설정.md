@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /users/alarm | 알람 설정  |
+| PUT    | /users/alarm | 알람 설정  |
 
 <br>
 
@@ -24,9 +24,12 @@
 
 ```json
 {
-    "alarmSet" : true
+    "alarmSet" : true,
+    "alarmTime": "9:00"
 }
 ```
+
+- alarmTime: 24시 형태
 
 
 #### ㅤ
