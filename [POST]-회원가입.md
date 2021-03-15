@@ -25,6 +25,7 @@
 {
     "nickName": "Gyunny",
     "whaleName": "남궁고래"
+    "deviceToken: "sdsdsdsdadqwda"
 }
 ```
 
