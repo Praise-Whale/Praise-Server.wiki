@@ -25,7 +25,7 @@
 ```json
 {
     "alarmSet" : true,
-    "alarmTime": "9:00"
+    "alarmTime": "20:00"
 }
 ```
 
