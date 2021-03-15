@@ -29,6 +29,7 @@
 }
 ```
 
+- alarmSet: true or false
 - alarmTime: 24시 형태
 
 
