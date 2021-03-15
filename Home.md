@@ -29,5 +29,5 @@
 
 ### ✔기타
 
-- [[PUT] 알람 설정](https://github.com/Praise-Whale/Praise_Server/wiki/%5BPOST%5D-%EC%95%8C%EB%9E%8C-%EC%84%A4%EC%A0%95) - 정균
+- [[PUT] 알람 설정](https://github.com/Praise-Whale/Praise-Server/wiki/%5BPUT%5D-%EC%95%8C%EB%9E%8C-%EC%84%A4%EC%A0%95) - 정균
 
