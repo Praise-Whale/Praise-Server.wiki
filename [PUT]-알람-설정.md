@@ -24,13 +24,11 @@
 
 ```json
 {
-    "alarmSet" : true,
-    "alarmTime": "20:00"
+    "alarmSet" : true
 }
 ```
 
 - alarmSet: true or false
-- alarmTime: 24시 형태
 
 
 #### ㅤ
