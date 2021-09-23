@@ -1,7 +1,7 @@
 
 > ## Token
 
-- accessToken : 기간 30일 
+- accessToken : 기간 1일 
 - refreshToken : 기간 30일
 
 
